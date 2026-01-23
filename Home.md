@@ -12,9 +12,10 @@ This wiki documents the development process of the Group Finder application, inc
 ## Quick Links
 - [Weekly Meetings](Weekly-Meetings)
 - [Task Assignments](Task-Assignments)
+- [Progress Updates](Progress-Updates)
 - [Technical Decisions](Technical-Decisions)
 - [Challenges & Solutions](Challenges-Solutions)
-- [Project Timeline](Project-Timeline)
+
 
 ## Latest Updates
 **[Date]:** Project repository and Kanban board established
