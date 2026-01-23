@@ -11,6 +11,7 @@ This wiki documents the development process of the Group Finder application, inc
 
 ## Quick Links
 - [Weekly Meetings](Weekly-Meetings)
+- [Task Assignments](Task-Assignments)
 - [Technical Decisions](Technical-Decisions)
 - [Challenges & Solutions](Challenges-Solutions)
 - [Project Timeline](Project-Timeline)
