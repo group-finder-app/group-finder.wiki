@@ -1,6 +1,6 @@
-# Progress Updates
+# Progress Updates (placeholders for milestone 02 + 03)
 
-## Week [Number]: [Start Date] - [End Date]
+## Week [Number]:
 
 ### Overall Status
 **Progress:** [X]% complete
@@ -11,36 +11,8 @@
 
 ### Component Progress
 
-#### Backend
+#### [Component name (eg frontend)]
 - **Status:** [X]% complete
 - **Completed:** [List completed items]
 - **In Progress:** [List current work]
 - **Next:** [Planned work]
-
-#### Frontend
-- **Status:** [X]% complete
-- **Completed:** [List completed items]
-- **In Progress:** [List current work]
-- **Next:** [Planned work]
-
-#### Documentation
-- **Status:** [X]% complete
-- **Completed:** [List completed items]
-- **In Progress:** [List current work]
-- **Next:** [Planned work]
-
-### Individual Updates
-**[Name]:**
-- Completed: [Work done]
-- Working on: [Current task]
-- Blockers: [Any issues]
-
-**[Name]:**
-- Completed: [Work done]
-- Working on: [Current task]
-- Blockers: [Any issues]
-
-### Metrics
-- **Code Commits:** [Number] this week
-- **Issues Closed:** [Number] this week
-- **Tests Passing:** [X]/[Y] tests
