@@ -1,18 +1,9 @@
-# Progress Updates (placeholders for milestone 02 + 03)
-
-## Week [Number]:
+# Progress Updates 
 
 ### Overall Status
-**Progress:** [X]% complete
-**On Schedule:** [Yes/No/At Risk]
-**Major Accomplishments:**
-- [Accomplishment 1]
-- [Accomplishment 2]
-
-### Component Progress
-
-#### [Component name (eg frontend)]
-- **Status:** [X]% complete
-- **Completed:** [List completed items]
-- **In Progress:** [List current work]
-- **Next:** [Planned work]
+**Progress:** Milestone 02
+**On Schedule:** [Yes]
+**Completed:**
+- Front-end setup
+- Back-end setup 
+- DB package
