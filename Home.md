@@ -18,5 +18,5 @@ This wiki documents the development process of the Group Finder application, inc
 
 
 ## Latest Updates
-**[Date]:** Project repository and Kanban board established
-**[Date]:** Initial requirements finalized
+- Completed Milestone 01 
+- Completed Milestone 02
