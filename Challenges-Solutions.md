@@ -2,7 +2,7 @@
 
 ## Challenges Log
 
-Challenge: Cross-Directory Path & Dependency Management
+Challenge: team using wrong file paths after merging
 
 Area: Project Structure
 
