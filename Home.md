@@ -20,3 +20,4 @@ This wiki documents the development process of the Group Finder application, inc
 ## Latest Updates
 - Completed Milestone 01 
 - Completed Milestone 02
+- Completed Milestone 03 & Finished Project
