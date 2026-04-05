@@ -1,14 +1,6 @@
 # Progress Updates 
 
 ### Overall Status
-**Progress:** Milestone 02
-**On Schedule:** [Yes]
-**Completed:**
-- Front-end setup
-- Back-end setup 
-- DB package
-
-### Overall Status
 **Progress:** Milestone 03
 **On Schedule:** [Yes]
 **Completed:**
