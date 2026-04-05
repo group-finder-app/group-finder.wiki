@@ -19,5 +19,8 @@ simplicity, not many dependencies
 **Status:** adopted
 
 **Description:** 
-we decided to utilize the express router to modularize our API endpoints and implement custom middleware for request logging and error handling. this helped with potential scalability issues and later debugging. 
+we decided to utilize the express router to modularize our API endpoints and implement custom middleware for request logging and error handling.
+
+**Rationale:** 
+this helped with potential scalability issues and later debugging. 
 
